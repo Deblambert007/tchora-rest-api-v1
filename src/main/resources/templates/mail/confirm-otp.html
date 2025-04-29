@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org" lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Confirmation OTP</title>
+</head>
+<body style="font-family: Arial, sans-serif; line-height: 1.6;">
+<h2 th:text="${title}">Confirmation de votre identité</h2>
+<p th:text="${message}">Utilisez le code ci-dessous pour valider votre action :</p>
+<div style="background-color: #f3f3f3; padding: 15px; border-radius: 5px; text-align: center;">
+    <h1 style="color: #2b2b2b;" th:text="${otp}">123456</h1>
+</div>
+<p style="font-size: 0.9em; color: gray;">Ce code expire dans 10 minutes.</p>
+<br/>
+<p>Merci,</p>
+<p><strong>L’équipe Tchora</strong></p>
+</body>
+</html>

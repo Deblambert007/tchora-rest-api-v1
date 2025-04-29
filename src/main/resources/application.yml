@@ -1,0 +1,43 @@
+server:
+  servlet:
+    context-path: /api/v1
+#  port: 8080
+
+spring:
+  application:
+    name: tchora-rest-api-v1
+
+  datasource:
+    url: jdbc:postgresql://localhost:5432/tchora
+    username: postgres
+    password: admin2024.
+    driver-class-name: org.postgresql.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    open-in-view: false
+
+  mail:
+    host: smtp.gmail.com
+    port: 587
+    username: deblambert2022@gmail.com
+    password: pqxvdsaeuadbyitl
+    properties:
+      mail:
+        smtp:
+          auth: true
+          starttls:
+            enable: true
+
+jwt:
+  secret-key: c9205da0391793836e5258c79baa0e7a5400a5aac6f4fcec987e174de1d0c770df13251d7557eeb982346014d95f2f6a38572f9d4db302eb90bf7993d341f85a41b554003c4838f0dad60e7e5a8abb5ad89277f79f87b1cbfec34c0691c677f97c03241a63f7176365d5e50bd2a1f6264987d63f60c1d09a0ed62691c3f01b6e54f7973b1d7c1403b13bdf6247ff161d4733f3ac0569f5993582727a750eda2d780fac33f2681c4f2da42b4c1912c1b6939b11cc87a0eeac1ba854f658ad02e4ffcaa9b0a3562fb636a0cbe446fd5d057fd4b1c672a2da0f5ba7c5c91c273d1766070d78d508bc8eaa5fbdbcd2158f7a06c29d38f27d49f5e07ff52d17b3e975
+  expiration-time: 3600000
+
+#aws:
+#  s3:
+#    access-key: "ta_cle_access"
+#    secret-key: "ta_cle_secrete"
+#    bucket-name: "ton_nom_de_bucket"
+#    region: "ta_region"
+
